@@ -40,7 +40,7 @@ export default function ScrollingTextSection() {
                   alt={item.text}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-black bg-opacity-20 flex items-center justify-center">
+                <div className="absolute inset-0 bg-opacity-20 flex items-center justify-center">
                   <h3 className="text-white text-2xl md:text-3xl font-bold text-center px-4">
                     {item.text}
                   </h3>

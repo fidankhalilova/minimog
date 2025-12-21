@@ -49,7 +49,7 @@ export default function InstagramSection() {
                 alt={`Instagram post ${index + 1}`}
                 className="w-full h-full object-cover group-hover:scale-110 transition duration-500"
               />
-              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition flex items-center justify-center">
+              <div className="absolute inset-0 bg-opacity-0 group-hover:bg-opacity-30 transition flex items-center justify-center">
                 <Instagram
                   className="text-white opacity-0 group-hover:opacity-100 transition"
                   size={32}

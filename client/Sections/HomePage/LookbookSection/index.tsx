@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { Plus } from "lucide-react";
 
 export default function LookbookSection() {
-  const [activeHotspot, setActiveHotspot] = useState(null);
+  const [activeHotspot, setActiveHotspot] = useState<number | null>(null); // Fix: Change type to number | null
 
   const lookbooks = [
     {

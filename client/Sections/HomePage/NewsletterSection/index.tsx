@@ -22,13 +22,13 @@ export default function NewsletterSection() {
         </p>
 
         <div className="max-w-md mx-auto">
-          <div className="flex gap-2">
+          <div className="flex gap-0">
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="Enter your email"
-              className="flex-1 px-4 py-3 text-black rounded-none focus:outline-none focus:ring-2 focus:ring-white"
+              className="flex-1 px-4 py-3 text-white rounded-none outline-none focus:ring-0 focus:ring-white border border-white"
             />
             <button
               onClick={handleSubmit}

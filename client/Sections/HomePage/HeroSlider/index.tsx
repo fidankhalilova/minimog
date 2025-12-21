@@ -59,13 +59,13 @@ export default function HeroSlider() {
             backgroundPosition: "center",
           }}
         >
-          <div className="absolute inset-0 bg-black bg-opacity-20" />
+          <div className="absolute inset-0 bg-opacity-20" />
           <div className="relative h-full container mx-auto px-4 flex items-center">
-            <div className="text-white max-w-xl">
+            <div className="text-black max-w-xl">
               <p className="text-sm uppercase tracking-wider mb-4">
                 {slide.subtitle}
               </p>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-normal mb-6 leading-tight w-1/2">
                 {slide.title}
               </h1>
               <button className="bg-white text-black px-8 py-3 font-medium hover:bg-gray-100 transition">
